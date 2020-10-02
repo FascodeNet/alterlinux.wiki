@@ -7,7 +7,7 @@
 
 ## AlterISO 3
 ### English
-[dev-stable docs/en/BUILD.md](https://github.com/FascodeNet/alterlinux/blob/dev-stable/docs/en/BUILD.md)
+[dev docs/en/BUILD.md](https://github.com/FascodeNet/alterlinux/blob/dev/docs/en/BUILD.md)
 
 ### 日本語
-[dev-stable docs/jp/BUILD.md](https://github.com/FascodeNet/alterlinux/blob/dev-stable/docs/jp/BUILD.md)
+[dev docs/jp/BUILD.md](https://github.com/FascodeNet/alterlinux/blob/dev/docs/jp/BUILD.md)
