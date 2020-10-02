@@ -1,13 +1,13 @@
-## AlterISO 2
-### English
-[dev-stable docs/en/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/dev-stable/docs/en/KERNEL.md)
-
-### 日本語
-[dev-stable docs/jp/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/dev-stable/docs/jp/KERNEL.md)
-
 ## AlterISO 3
 ### English
-[alteriso-3-mainline docs/en/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/alteriso-3-mainline/docs/en/KERNEL.md)
+[dev docs/en/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/dev/docs/en/KERNEL.md)
 
 ### 日本語
-[alteriso-3-mainline docs/jp/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/alteriso-3-mainline/docs/jp/KERNEL.md)
+[dev docs/jp/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/dev/docs/jp/KERNEL.md)
+
+## AlterISO 2
+### English
+[alteriso-2 docs/en/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/alteriso-2/docs/en/KERNEL.md)
+
+### 日本語
+[alteriso-2 docs/jp/KERNEL.md](https://github.com/FascodeNet/alterlinux/blob/alteriso-2/docs/jp/KERNEL.md)
